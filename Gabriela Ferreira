@@ -1,0 +1,50 @@
+"usando do while" (descrescente)                                                                       
+andar = 20
+
+while True:
+    if andar != 13:
+        print(andar)
+    andar -= 1
+
+    if andar < 1:
+        break
+
+
+"usando while" (descrescente)
+andar = 20
+
+while andar >= 1:
+    if andar != 13:
+        print(andar)
+    andar -= 1
+
+
+"usando for"  (descrescente)
+for andar in range(20, 0, -1):
+    if andar != 13:
+        print(andar)
+
+
+"usando do while" (crescente)
+andar = 20
+
+while True:
+    if andar != 13:
+        print(andar)
+    andar -= 1
+
+    if andar < 1:
+        brea
+
+"usando while" (crescente)
+andar = 20
+
+while andar >= 1:
+    if andar != 13:
+        print(andar)
+    andar -= 1
+
+"usando for"  (crescente)
+for andar in range(20, 0, -1):
+    if andar != 13:
+        print(andar)
